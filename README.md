@@ -1,3 +1,6 @@
+DEPRECATED: Please use [qumine/server](https://github.com/qumine/server) instead
+---
+
 QuMine - Integrations - BlueMap
 ---
 
